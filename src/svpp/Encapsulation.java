@@ -1,0 +1,5 @@
+package svpp;
+
+class Encapsulation {
+
+}
